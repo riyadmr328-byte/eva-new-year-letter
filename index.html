@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b18">
+  <title>For Eva — A New Year Letter</title>
+  <style>
+    :root{--pink:#f5a9cf;--rose:#e879ad;--lav:#c7a8ff;--cream:#fff0f7;--muted:#cbb8d0;--glass:rgba(36,23,44,.78)}
+    *{box-sizing:border-box}
+    html{min-height:100%;background:#100b18}
+    body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff7fc;font-family:system-ui,-apple-system,"Noto Sans Bengali","Segoe UI",sans-serif;background:radial-gradient(ellipse at 15% 12%,#56294f 0,transparent 34%),radial-gradient(ellipse at 90% 80%,#28234f 0,transparent 36%),linear-gradient(145deg,#100b18,#1a1023 55%,#100d1c);display:flex;align-items:center;justify-content:center;padding:22px 14px}
+    body:before,body:after{content:"";position:fixed;inset:-30%;pointer-events:none;z-index:0;background-image:radial-gradient(2px 2px at 12% 22%,#fff 45%,transparent 60%),radial-gradient(1.5px 1.5px at 71% 13%,#f9c5e0 45%,transparent 60%),radial-gradient(2px 2px at 82% 68%,#fff 45%,transparent 60%),radial-gradient(1px 1px at 35% 81%,#d9c2ff 45%,transparent 60%),radial-gradient(1.5px 1.5px at 52% 44%,#fff 45%,transparent 60%);background-size:310px 290px;opacity:.65;animation:drift 45s linear infinite}
+    body:after{opacity:.3;transform:scale(1.4);animation-duration:70s}
+    @keyframes drift{to{transform:translate3d(50px,-45px,0)}}
+    .wrap{position:relative;z-index:1;width:min(100%,520px);margin:auto}
+    .topline{display:flex;align-items:center;justify-content:space-between;margin:0 5px 13px;color:#d8bfd5;font-size:11px;letter-spacing:2.2px;text-transform:uppercase}
+    .sound{border:1px solid #ffffff26;background:#ffffff0c;color:#f8d8eb;border-radius:99px;padding:8px 12px;font-size:12px;cursor:pointer}
+    .shell{border:1px solid #f6c5df3b;border-radius:30px;padding:1px;background:linear-gradient(135deg,#f7c7e85c,#b9a3ff28,#f4b1d533);box-shadow:0 24px 90px #0008,0 0 42px #e88db51c}
+    .card{position:relative;min-height:560px;overflow:hidden;border-radius:29px;padding:clamp(25px,7vw,42px) clamp(20px,6vw,36px);background:linear-gradient(155deg,rgba(43,26,49,.97),rgba(21,17,35,.97));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+    .card:before{content:"";position:absolute;inset:11px;border:1px solid #f5c4df25;border-radius:22px;pointer-events:none}
+    .corner{position:absolute;color:#efb6d7;font-size:20px;opacity:.7}.c1{top:24px;left:27px}.c2{top:24px;right:27px}.c3{bottom:24px;left:27px}.c4{bottom:24px;right:27px}
+    .progress-wrap{height:3px;width:100%;background:#ffffff13;border-radius:9px;margin:0 0 18px;overflow:hidden}
+    .progress{height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--lav));transition:width .45s ease}
+    .kicker{color:#eab6d3;font-size:10px;letter-spacing:3px;font-weight:750;margin:4px 0 15px}
+    h1{font-family:Georgia,"Noto Serif Bengali",serif;font-weight:600;font-size:clamp(29px,8vw,42px);line-height:1.36;color:#ffe4f1;margin:7px 0 17px;text-shadow:0 3px 28px #ee9dc544}
+    p{font-size:clamp(15px,4.2vw,17px);line-height:1.95;color:#eadce9;margin:8px 0;max-width:390px}
+    .sub{font-size:12px;color:#bda9c1;margin-top:12px}
+    .ornament{font-size:34px;margin-bottom:9px;filter:drop-shadow(0 0 12px #f19bc766)}
+    .btn{margin-top:26px;border:0;border-radius:999px;padding:14px 25px;min-width:190px;color:#2b1730;font-weight:800;font-size:15px;background:linear-gradient(110deg,#f6b7d5,#d5b8ff);box-shadow:0 8px 26px #d98bb544;cursor:pointer;transition:transform .2s,filter .2s}
+    .btn:active{transform:scale(.97)}.btn:hover{filter:brightness(1.07)}
+    .secondary{margin-top:12px;background:#ffffff0c;color:#f5d9e9;border:1px solid #ffffff25;box-shadow:none;min-width:0;font-size:12px;padding:10px 18px}
+    .note{font-size:10px;color:#a88fa9;letter-spacing:1.2px;margin-top:24px}
+    .fade{animation:enter .55s cubic-bezier(.2,.7,.2,1)}
+    @keyframes enter{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+    .float{position:fixed;z-index:0;pointer-events:none;opacity:0;animation:rise 8s ease-in infinite;font-size:17px}
+    @keyframes rise{0%{transform:translateY(25px) rotate(0);opacity:0}15%{opacity:.6}85%{opacity:.45}100%{transform:translateY(-105vh) rotate(28deg);opacity:0}}
+    .seal{width:94px;height:94px;border-radius:50%;display:grid;place-items:center;margin:7px auto 20px;background:radial-gradient(circle at 35% 30%,#f8c9e3,#bc78ac 60%,#69436f);box-shadow:0 0 0 8px #f3b6d51a,0 0 35px #e99acb55;font-size:37px}
+    .heartline{font-size:31px;letter-spacing:8px;margin:15px 0 4px}
+    .signature{font-family:Georgia,serif;font-style:italic;color:#f4bad8;font-size:18px;margin-top:15px}
+    @media(max-height:700px){.card{min-height:500px;padding-top:25px;padding-bottom:25px}}
+  </style>
+</head>
+<body>
+  <div class="float" style="left:9%;animation-delay:0s">✧</div><div class="float" style="left:25%;animation-delay:3s">♡</div><div class="float" style="left:78%;animation-delay:1.5s">✦</div><div class="float" style="left:91%;animation-delay:5s">✧</div>
+  <main class="wrap">
+    <div class="topline"><span>01 · 01 · 2027</span><button class="sound" id="sound" type="button">♫ Sound off</button></div>
+    <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+    <div class="shell">
+      <section class="card fade" id="card" aria-live="polite">
+        <span class="corner c1">✧</span><span class="corner c2">♡</span><span class="corner c3">♡</span><span class="corner c4">✧</span>
+        <div class="ornament">✦ 🎀 ✦</div>
+        <div class="kicker">A LITTLE NEW YEAR SURPRISE</div>
+        <div class="seal">💌</div>
+        <h1>ইভা, তোমার জন্য<br>একটা ছোট্ট চিঠি</h1>
+        <p>এই নতুন বছরের শুরুতে তোমার জন্য সাজানো কয়েকটা কথা…</p>
+        <p class="sub">প্রতিটা দরজা খুলতে নিচের বাটনে চাপ দিও 🦋</p>
+        <button class="btn" id="next" type="button">চিঠিটা খুলে দেখো ♡</button>
+        <div class="note">MADE WITH WARM WISHES · 2027</div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const pages=[
+      {tag:"01 · A FRESH BEGINNING",icon:"🌙",title:"নতুন বছরের প্রথম আলো…",body:"আরেকটা নতুন বছর এসে গেল।<br>পুরোনো দিনের সব ব্যস্ততার মাঝে আজ তোমার জন্য একটু থেমে কিছু সুন্দর কথা লিখতে ইচ্ছে হলো।"},
+      {tag:"02 · A LITTLE THOUGHT",icon:"🦋",title:"একটা ছোট্ট কথা",body:"কিছু মানুষ থাকে, যাদের কথা মনে পড়লে অকারণেই মনটা ভালো হয়ে যায়।<br>তুমি আমার কাছে তেমনই একজন বিশেষ মানুষ।"},
+      {tag:"03 · WISHES FOR YOU",icon:"🌷",title:"তোমার জন্য আমার চাওয়া",body:"তোমার প্রতিটি সকাল শুরু হোক হাসি দিয়ে।<br>কঠিন দিনগুলো সহজ হয়ে যাক, আর তোমার ছোট-বড় স্বপ্নগুলো একে একে সত্যি হোক।"},
+      {tag:"04 · KEEP SHINING",icon:"✨",title:"নিজের মতো করে উজ্জ্বল থেকো",body:"নিজের ওপর বিশ্বাস রেখো, নিজের যত্ন নিও, আর কখনো নিজের সুন্দর স্বপ্নগুলোকে ছোট করে দেখো না।<br>তোমার সামনে অনেক সুন্দর সম্ভাবনা অপেক্ষা করছে।"},
+      {tag:"05 · THE NEW YEAR WISH",icon:"🥹",title:"Happy New Year, Eva!",body:"২০২৭ সাল তোমার জীবনে নিয়ে আসুক শান্তি, সুস্থতা, সাফল্য আর অগণিত সুন্দর মুহূর্ত।<br>তোমার প্রতিটি ভালো চাওয়া পূরণ হোক। নতুন বছরটা তোমার জন্য সত্যিই অসাধারণ হোক।"},
+      {tag:"06 · ONE LAST NOTE",icon:"🫀",title:"শেষে শুধু এটুকুই…",body:"নতুন বছর, নতুন স্মৃতি, নতুন সম্ভাবনা—<br>তবুও কিছু মানুষ সবসময়ই বিশেষ থেকে যায়।<br><br><strong>ভালো থেকো, ইভা। নিজের যত্ন নিও।</strong><div class='heartline'>🫀 🫶 ✨</div><div class='signature'>With warm wishes, always ♡</div>"}
+    ];
+    let index=-1,audioOn=false,ctx=null;
+    const card=document.getElementById('card'),progress=document.getElementById('progress'),sound=document.getElementById('sound');
+    function renderStart(){index=-1;progress.style.width='0%';card.classList.remove('fade');void card.offsetWidth;card.classList.add('fade');card.innerHTML=`<span class="corner c1">✧</span><span class="corner c2">♡</span><span class="corner c3">♡</span><span class="corner c4">✧</span><div class="ornament">✦ 🎀 ✦</div><div class="kicker">A LITTLE NEW YEAR SURPRISE</div><div class="seal">💌</div><h1>ইভা, তোমার জন্য<br>একটা ছোট্ট চিঠি</h1><p>এই নতুন বছরের শুরুতে তোমার জন্য সাজানো কয়েকটা কথা…</p><p class="sub">প্রতিটা দরজা খুলতে নিচের বাটনে চাপ দিও 🦋</p><button class="btn" id="next">চিঠিটা খুলে দেখো ♡</button><div class="note">MADE WITH WARM WISHES · 2027</div>`;document.getElementById('next').addEventListener('click',nextPage)}
+    function chime(){if(!audioOn)return;try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=660;g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.045,ctx.currentTime+.03);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.5);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.52)}catch(e){}} 
+    function nextPage(){index++;if(index>=pages.length){renderStart();return}chime();let p=pages[index];card.classList.remove('fade');void card.offsetWidth;card.classList.add('fade');progress.style.width=((index+1)/pages.length*100)+'%';card.innerHTML=`<span class="corner c1">✧</span><span class="corner c2">♡</span><span class="corner c3">♡</span><span class="corner c4">✧</span><div class="ornament">${p.icon}</div><div class="kicker">${p.tag}</div><h1>${p.title}</h1><p>${p.body}</p><button class="btn" id="next">${index===pages.length-1?'শুরু থেকে আবার দেখো ↺':'পরের পাতাটি খোলো →'}</button><div class="note">A LITTLE NOTE FOR EVA · ${String(index+1).padStart(2,'0')} / 06</div>`;document.getElementById('next').addEventListener('click',nextPage)}
+    document.getElementById('next').addEventListener('click',nextPage);
+    sound.addEventListener('click',()=>{audioOn=!audioOn;sound.textContent=audioOn?'♫ Sound on':'♫ Sound off';if(audioOn)chime()});
+  </script>
+</body>
+</html>
